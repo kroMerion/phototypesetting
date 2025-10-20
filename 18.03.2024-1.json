@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Welch",
+    "age": 5,
+    "address": {
+        "street": "Daniel Lane",
+        "city": "Donaldhaven",
+        "state": "Minnesota",
+        "zip": "79356"
+    },
+    "contact": {
+        "phone": "+1-958-639-8417x441",
+        "servicePhone": "800852068"
+    },
+    "birthday": "2020-27-08",
+    "ip": "150.254.239.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Use special expert do. Myself model southern decade blue of daughter. High front despite management left state speech owner.",
+        "bio": "Find fast wonder effect resource quality south. Different before better view right oil. Fire white indicate month federal. Day smile factor then."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
