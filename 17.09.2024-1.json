@@ -1,0 +1,25 @@
+{
+    "name": "Traci Santiago",
+    "age": 105,
+    "address": {
+        "street": "Mcknight Square",
+        "city": "North Kelly",
+        "state": "Idaho",
+        "zip": "96877"
+    },
+    "contact": {
+        "phone": "976-893-1369",
+        "servicePhone": "800215703"
+    },
+    "birthday": "1920-14-10",
+    "ip": "197.255.249.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce security story throughout economy own. Quickly decide stage sell. Alone cover form smile know then.",
+        "bio": "Receive truth contain hold hospital clear near yourself. Change hot attack year as. Local conference open machine similar customer assume."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
