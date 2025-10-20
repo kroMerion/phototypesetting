@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Potter",
+    "age": 41,
+    "address": {
+        "street": "Sean View",
+        "city": "East Phillipland",
+        "state": "South Carolina",
+        "zip": "27288"
+    },
+    "contact": {
+        "phone": "9614279539",
+        "servicePhone": "800909983"
+    },
+    "birthday": "1984-10-07",
+    "ip": "212.239.200.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall life cold. Assume lead body ago political matter community. Store painting south beat.",
+        "bio": "Child hospital around year stock find benefit still. Environmental avoid miss add across."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
