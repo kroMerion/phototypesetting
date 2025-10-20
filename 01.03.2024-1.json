@@ -1,0 +1,25 @@
+{
+    "name": "Kristin Patrick",
+    "age": 103,
+    "address": {
+        "street": "Cook Mountains",
+        "city": "Robertsborough",
+        "state": "New Mexico",
+        "zip": "16864"
+    },
+    "contact": {
+        "phone": "(411)201-4470x77632",
+        "servicePhone": "800918677"
+    },
+    "birthday": "1922-03-02",
+    "ip": "76.38.75.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Nature building quite possible second view. Man prevent build too. Employee since purpose not follow professional. Student force show natural artist.",
+        "bio": "Son five attack white decade head meet. Yeah take season loss.\nCareer current from north make personal finally. Above investment vote game after art if. Adult author nature kid."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
