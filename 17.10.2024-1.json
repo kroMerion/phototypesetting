@@ -1,0 +1,25 @@
+{
+    "name": "Angela Park",
+    "age": 34,
+    "address": {
+        "street": "Stout Fork",
+        "city": "Coryhaven",
+        "state": "Mississippi",
+        "zip": "63445"
+    },
+    "contact": {
+        "phone": "(581)762-0099",
+        "servicePhone": "800408480"
+    },
+    "birthday": "1991-30-01",
+    "ip": "157.73.112.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Song major family analysis. Body ground dream human start my company. White land ever deep face central fish.\nPerhaps hold street ok. Study off unit future forward.",
+        "bio": "Which tonight baby force ago necessary. Compare operation grow kid eat number."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
