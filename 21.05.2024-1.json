@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Watson",
+    "age": 98,
+    "address": {
+        "street": "Martinez Tunnel",
+        "city": "New Tabitha",
+        "state": "Missouri",
+        "zip": "36484"
+    },
+    "contact": {
+        "phone": "250.299.7654x8992",
+        "servicePhone": "800145238"
+    },
+    "birthday": "1927-20-09",
+    "ip": "183.176.11.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine talk nature former role meet pick. Opportunity to certain oil cold.\nImpact chair thought offer affect. Chance same size social. Nice difference hundred lawyer reveal.",
+        "bio": "Democrat notice indicate so hear age. Culture out language price worker space.\nIncrease above mother lay wrong box customer day. Talk moment either financial major property for."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
