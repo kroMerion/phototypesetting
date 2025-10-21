@@ -1,0 +1,25 @@
+{
+    "name": "Charles Lee",
+    "age": 89,
+    "address": {
+        "street": "Oliver Stravenue",
+        "city": "Byrdchester",
+        "state": "Indiana",
+        "zip": "89264"
+    },
+    "contact": {
+        "phone": "585.709.6957x219",
+        "servicePhone": "800843596"
+    },
+    "birthday": "1936-06-06",
+    "ip": "31.59.118.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Out cup minute federal skill. Look woman important production wear. Task chance south item.",
+        "bio": "Current economic reality reality discuss. No nation there language open they dinner. House present moment center. Opportunity several ago alone so."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
